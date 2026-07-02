@@ -1,0 +1,30 @@
+{
+    "bootcamp": {
+        "title": "Karvand Python",
+        "year": 2026
+    },
+    "karvands": [
+        {
+            "id": 1,
+            "full_name": "ali moradi",
+            "email": "moradi@gimail.com",
+            "city": "kerman",
+            "education": {
+                "degree": "lisans",
+                "field": "shimi"
+            },
+            "skills": []
+        },
+        {
+            "id": 2,
+            "full_name": "mohammad mohammadian",
+            "email": "mohammadian.com",
+            "city": "nemidonam",
+            "education": {
+                "degree": "nemisodhjs",
+                "field": "nemidoonam"
+            },
+            "skills": []
+        }
+    ]
+}

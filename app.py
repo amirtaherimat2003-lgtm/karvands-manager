@@ -142,10 +142,6 @@ def main():
         elif choice == '3': search_karvand()
         elif choice == '5': edit_karvand()
         elif choice == '6': delete_karvand()
-        elif choice == '7': generate_report()
-        elif choice == '8': break
-        else: print(" گزینه نامعتبر.")
-
 if __name__ == "__main__":
     main()
 

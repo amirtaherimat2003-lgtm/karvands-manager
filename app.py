@@ -142,6 +142,7 @@ def main():
         elif choice == '3': search_karvand()
         elif choice == '5': edit_karvand()
         elif choice == '6': delete_karvand()
+        elif choice == '8': break
 if __name__ == "__main__":
     main()
 
